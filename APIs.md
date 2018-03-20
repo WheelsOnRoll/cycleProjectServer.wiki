@@ -2,8 +2,8 @@
 
 # Android
 
-**1. Register User**
-----
+## 1. Register User
+
 Allows user to register to the app. Returns json with success = True or False based on the outcome of the result
 
 **URL**  
@@ -36,21 +36,20 @@ Content: `{ error : "You are unauthorized to make this request." }`
 
 **Sample Call:**
 
-  ```javascript
-    $.ajax({
-      url: "/login",
-      dataType: "json",
-      data: JSON.stringify({ 'username':'salman', 'email': '123@gmail.com', 'password':'salman@123'}),
-      type : "POST",
-      success : function(r) {
-        console.log(r);
-      }
-    });
-  ```
+```javascript
+  $.ajax({
+    url: "/login",
+    dataType: "json",
+    data: JSON.stringify({ 'username':'salman', 'email': '123@gmail.com', 'password':'salman@123'}),
+    type : "POST",
+    success : function(r) {
+      console.log(r);
+    }
+  });
+```
 
+## 2. Login User
 
-**2. Login User**
-----
 Allows user to login to the app. Returns json with success = True or False based on the outcome of the result. User can login to the app only if he has a valid RFID Number.
 
 **URL**  
@@ -90,20 +89,20 @@ Content: `{ error : "You are unauthorized to make this request." }`
 
 **Sample Call:**
 
-  ```javascript
-    $.ajax({
-      url: "/login",
-      dataType: "json",
-      data: JSON.stringify({ 'email': '123@gmail.com', 'password':'salman@123'}),
-      type : "POST",
-      success : function(r) {
-        console.log(r);
-      }
-    });
-  ```
+```javascript
+  $.ajax({
+    url: "/login",
+    dataType: "json",
+    data: JSON.stringify({ 'email': '123@gmail.com', 'password':'salman@123'}),
+    type : "POST",
+    success : function(r) {
+      console.log(r);
+    }
+  });
+```
 
-**3. Recieve QR Code**
-----
+## 3. Recieve QR Code
+
 User sends a QR Code after logging into the app. The QR Code scanning enables the user to start the ride
 
 **URL**  
@@ -143,14 +142,14 @@ Content: `{ error : "You are unauthorized to make this request." }`
 
 **Sample Call:**
 
-  ```javascript
-    $.ajax({
-      url: "/login",
-      dataType: "json",
-      data: JSON.stringify({ 'email': '123@gmail.com', 'password':'salman@123'}),
-      type : "POST",
-      success : function(r) {
-        console.log(r);
-      }
-    });
-  ```
+```javascript
+  $.ajax({
+    url: "/login",
+    dataType: "json",
+    data: JSON.stringify({ 'email': '123@gmail.com', 'password':'salman@123'}),
+    type : "POST",
+    success : function(r) {
+      console.log(r);
+    }
+  });
+```

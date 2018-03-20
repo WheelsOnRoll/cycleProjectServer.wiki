@@ -1,4 +1,4 @@
-# 1. Models
+# Models
 
 ## Users
 * id -> Primary Key 
@@ -20,4 +20,3 @@
 * id -> Primary Key
 * cycle_name
 * model_number
-
